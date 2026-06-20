@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smile Clinic — Стоматологічна клініка у Києві</title>
+    <meta
+      name="description"
+      content="Smile Clinic — сучасна стоматологічна клініка у Києві. Лікування зубів, імплантація, протезування, ортодонтія, відбілювання. Без болю, з турботою про кожного пацієнта."
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Smile Clinic — Стоматологічна клініка у Києві" />
+    <meta
+      property="og:description"
+      content="Здорова усмішка — наша головна турбота. Комплексний підхід, сучасні технології та турбота про кожного пацієнта."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://smile-clinic.ua" />
+    <meta
+      property="og:image"
+      content="https://placehold.co/1200x630/2B7FE8/ffffff?text=Smile+Clinic"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Raleway:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a href="#" class="logo" aria-label="Smile Clinic — на головну">
+          <div class="logo__icon">
+            <svg
+              viewBox="0 0 40 40"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <rect width="40" height="40" rx="10" fill="#2B7FE8" />
+              <path
+                d="M20 8C15.5 8 12 11 12 15.5c0 2.5.8 4.5 2 6.5 1.5 2.5 2.5 5 2.5 7.5 0 .8.7 1.5 1.5 1.5s1.5-.7 1.5-1.5V26c0-.8.7-1.5 1.5-1.5s1.5.7 1.5 1.5v3.5c0 .8.7 1.5 1.5 1.5s1.5-.7 1.5-1.5c0-2.5 1-5 2.5-7.5 1.2-2 2-4 2-6.5C28 11 24.5 8 20 8z"
+                fill="white"
+              />
+            </svg>
+          </div>
+          <div class="logo__text">
+            <span class="logo__name">Smile Clinic</span>
+            <span class="logo__sub">стоматологічна клініка</span>
+          </div>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Основна навігація">
+          <ul class="nav__list">
+            <li><a href="#services" class="nav__link">Послуги</a></li>
+            <li><a href="#about" class="nav__link">Про клініку</a></li>
+            <li><a href="#doctors" class="nav__link">Лікарі</a></li>
+            <li><a href="#prices" class="nav__link">Ціни</a></li>
+            <li><a href="#reviews" class="nav__link">Відгуки</a></li>
+            <li><a href="#contacts" class="nav__link">Контакти</a></li>
+          </ul>
+        </nav>
+
+        <div class="header__right">
+          <a href="tel:+380441234567" class="header__phone">+380 44 143-44-99</a>
+          <a href="#appointment" class="btn btn--primary">Записатися на прийом</a>
+        </div>
+
+        <button
+          class="burger"
+          id="burger"
+          aria-label="Відкрити меню"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <!-- ========== HERO ========== -->
+      <section class="hero" id="home">
+        <div class="container hero__inner">
+          <div class="hero__content fade-in">
+            <div class="hero__badge">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#2B7FE8"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 2C8 2 5 5 5 9c0 3 1.5 5.5 3.5 7.5L12 22l3.5-5.5C17.5 14.5 19 12 19 9c0-4-3-7-7-7z"
+                />
+                <circle cx="12" cy="9" r="2.5" />
+              </svg>
+              Сучасна стоматологія для всієї родини
+            </div>
+            <h1 class="hero__title">Здорова усмішка&nbsp;— наша головна турбота</h1>
+            <p class="hero__subtitle">
+              Ми поєднуємо передові технології з індивідуальним підходом до кожного пацієнта.
+              Лікування без болю, результат — на все життя.
+            </p>
+            <div class="hero__actions">
+              <a href="#appointment" class="btn btn--primary btn--lg">Записатися на прийом</a>
+              <button class="btn-video" aria-label="Подивитися відео про клініку"></button>
+            </div>
+            <div class="hero__stats">
+              <div class="hero__stat">
+                <strong>12+</strong>
+                <span>років роботи</span>
+              </div>
+              <div class="hero__stat-divider"></div>
+              <div class="hero__stat">
+                <strong>8 000+</strong>
+                <span>задоволених пацієнтів</span>
+              </div>
+              <div class="hero__stat-divider"></div>
+              <div class="hero__stat">
+                <strong>15</strong>
+                <span>лікарів-спеціалістів</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero__image fade-in fade-in--delay">
+            <!-- Замініть на реальне фото пацієнтки у кріслі стоматолога -->
+            <img
+              src="images/chair.webp"
+              alt="Щаслива пацієнтка у стоматологічному кріслі клініки Smile Clinic"
+              width="420"
+              height="540"
+            />
+            <div class="hero__image-card">
+              <div class="hero__image-card-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2B7FE8"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <path d="M22 11.08V12a10 10 0 11-5.93-9.14" />
+                  <polyline points="22 4 12 14.01 9 11.01" />
+                </svg>
+              </div>
+              <div>
+                <strong>Лікування без болю</strong>
+                <span>Сучасна анестезія</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SERVICES ========== -->
+      <section class="services" id="services">
+        <div class="container">
+          <div class="section-header fade-in">
+            <h2 class="section-title">Наші послуги</h2>
+            <div class="section-line"></div>
+            <p class="section-subtitle">
+              Повний спектр стоматологічних послуг для дорослих і дітей під одним дахом
+            </p>
+          </div>
+          <div class="services__grid">
+            <article class="service-card fade-in">
+              <div class="service-card__icon">
+                <svg
+                  viewBox="0 0 64 64"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M32 8C24 8 18 14 18 22c0 5 1.5 9 4 13 3 5 5 10 5 15 0 1.1.9 2 2 2s2-.9 2-2V47c0-1.1.9-2 2-2s2 .9 2 2v11c0 1.1.9 2 2 2s2-.9 2-2c0-5 2-10 5-15 2.5-4 4-8 4-13 0-8-6-14-14-14h-4z"
+                    stroke="#2B7FE8"
+                    stroke-width="2.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="service-card__title">Лікування зубів</h3>
+              <p class="service-card__desc">
+                Терапевтичне лікування карієсу, пульпіту та пародонтиту будь-якої складності
+              </p>
+              <span class="service-card__price">від 800 грн</span>
+            </article>
+
+            <article class="service-card fade-in">
+              <div class="service-card__icon">
+                <svg
+                  viewBox="0 0 64 64"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="28"
+                    y="8"
+                    width="8"
+                    height="20"
+                    rx="4"
+                    stroke="#2B7FE8"
+                    stroke-width="2.5"
+                  />
+                  <path
+                    d="M24 28h16l4 28H20L24 28z"
+                    stroke="#2B7FE8"
+                    stroke-width="2.5"
+                    stroke-linejoin="round"
+                  />
+                  <path d="M20 38h24" stroke="#2B7FE8" stroke-width="2" />
+                </svg>
+              </div>
+              <h3 class="service-card__title">Імплантація</h3>
+              <p class="service-card__desc">
+                Встановлення імплантів провідних брендів з гарантією 10 років на конструкцію
+              </p>
+              <span class="service-card__price">від 12 000 грн</span>
+            </article>
+
+            <article class="service-card fade-in">
+              <div class="service-card__icon">
+                <svg
+                  viewBox="0 0 64 64"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M16 20c0-4.4 3.6-8 8-8h16c4.4 0 8 3.6 8 8 0 3-1.5 5.5-4 7v17c0 1.1-.9 2-2 2H22c-1.1 0-2-.9-2-2V27c-2.5-1.5-4-4-4-7z"
+                    stroke="#2B7FE8"
+                    stroke-width="2.5"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M22 36h20M22 42h20"
+                    stroke="#2B7FE8"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="service-card__title">Протезування</h3>
+              <p class="service-card__desc">
+                Відновлення зубів металокерамічними та цирконієвими коронками, вінірами
+              </p>
+              <span class="service-card__price">від 4 500 грн</span>
+            </article>
+
+            <article class="service-card fade-in">
+              <div class="service-card__icon">
+                <svg
+                  viewBox="0 0 64 64"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <rect
+                    x="16"
+                    y="18"
+                    width="32"
+                    height="28"
+                    rx="4"
+                    stroke="#2B7FE8"
+                    stroke-width="2.5"
+                  />
+                  <path
+                    d="M22 18v-4M30 18v-4M38 18v-4M42 18v-4"
+                    stroke="#2B7FE8"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M22 46v4M30 46v4M38 46v4M42 46v4"
+                    stroke="#2B7FE8"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                  <path d="M16 30h32M16 38h32" stroke="#2B7FE8" stroke-width="2" />
+                </svg>
+              </div>
+              <h3 class="service-card__title">Ортодонтія</h3>
+              <p class="service-card__desc">
+                Виправлення прикусу металевими та керамічними брекетами, прозорими елайнерами
+              </p>
+              <span class="service-card__price">від 18 000 грн</span>
+            </article>
+
+            <article class="service-card fade-in">
+              <div class="service-card__icon">
+                <svg
+                  viewBox="0 0 64 64"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M32 8C24 8 18 14 18 22c0 5 1.5 9 4 13 3 5 5 10 5 15 0 1.1.9 2 2 2s2-.9 2-2V47c0-1.1.9-2 2-2s2 .9 2 2v11c0 1.1.9 2 2 2s2-.9 2-2c0-5 2-10 5-15 2.5-4 4-8 4-13 0-8-6-14-14-14h-4z"
+                    stroke="#2B7FE8"
+                    stroke-width="2.5"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M38 10l2-4M42 14l3-2M40 18l3 1"
+                    stroke="#2B7FE8"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </div>
+              <h3 class="service-card__title">Відбілювання</h3>
+              <p class="service-card__desc">
+                Безпечне відбілювання системою Zoom 4 — до 8 тонів за одне відвідування
+              </p>
+              <span class="service-card__price">від 3 500 грн</span>
+            </article>
+
+            <article class="service-card fade-in">
+              <div class="service-card__icon">
+                <svg
+                  viewBox="0 0 64 64"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M32 8C24 8 18 14 18 22c0 5 1.5 9 4 13 3 5 5 10 5 15 0 1.1.9 2 2 2s2-.9 2-2V47c0-1.1.9-2 2-2s2 .9 2 2v11c0 1.1.9 2 2 2s2-.9 2-2c0-5 2-10 5-15 2.5-4 4-8 4-13 0-8-6-14-14-14h-4z"
+                    stroke="#2B7FE8"
+                    stroke-width="2.5"
+                    stroke-linejoin="round"
+                  />
+                  <rect
+                    x="20"
+                    y="14"
+                    width="24"
+                    height="8"
+                    rx="2"
+                    stroke="#2B7FE8"
+                    stroke-width="2"
+                  />
+                </svg>
+              </div>
+              <h3 class="service-card__title">Гігієна</h3>
+              <p class="service-card__desc">
+                Професійне чищення ультразвуком, Air Flow та нанесення захисного покриття
+              </p>
+              <span class="service-card__price">від 1 200 грн</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== ABOUT / WHY US ========== -->
+      <section class="about" id="about">
+        <div class="container about__inner">
+          <div class="about__content fade-in">
+            <p class="about__eyebrow">Про клініку</p>
+            <h2 class="about__title">Чому обирають нас?</h2>
+            <p class="about__desc">
+              Ми об'єднуємо досвід, технології та щире ставлення до кожного пацієнта. Клініка Smile
+              Clinic заснована у 2012 році й за цей час стала місцем, де тисячі киян повернули собі
+              впевнену усмішку. Наша мета — не просто лікування, а довгострокове здоров'я ваших
+              зубів.
+            </p>
+
+            <ul class="about__list">
+              <li class="about__item">
+                <div class="about__item-icon">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#2B7FE8"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="8" r="4" />
+                    <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                  </svg>
+                </div>
+                <div>
+                  <strong>Досвідчені лікарі</strong>
+                  <span
+                    >Стаж наших спеціалістів — від 7 до 20 років, регулярне навчання за
+                    кордоном</span
+                  >
+                </div>
+              </li>
+              <li class="about__item">
+                <div class="about__item-icon">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#2B7FE8"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="6" width="18" height="13" rx="2" />
+                    <path d="M8 6V4h8v2" />
+                    <path d="M12 11v4M10 13h4" />
+                  </svg>
+                </div>
+                <div>
+                  <strong>Сучасне обладнання</strong>
+                  <span
+                    >Цифровий рентген, 3D-томограф, лазер — лікування за міжнародними
+                    стандартами</span
+                  >
+                </div>
+              </li>
+              <li class="about__item">
+                <div class="about__item-icon">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#2B7FE8"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>
+                </div>
+                <div>
+                  <strong>Безпека та комфорт</strong>
+                  <span
+                    >Стерилізація інструментів відповідно до стандартів ВООЗ, одноразові
+                    матеріали</span
+                  >
+                </div>
+              </li>
+              <li class="about__item">
+                <div class="about__item-icon">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#2B7FE8"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                  </svg>
+                </div>
+                <div>
+                  <strong>Індивідуальний підхід</strong>
+                  <span>Детальний план лікування, розстрочка 0% до 12 місяців без переплат</span>
+                </div>
+              </li>
+            </ul>
+
+            <a href="#doctors" class="btn btn--outline">Детальніше про клініку</a>
+          </div>
+
+          <div class="about__image fade-in fade-in--delay">
+            <!-- Замініть на реальне фото рецепції або інтер'єру клініки -->
+            <img
+              src="images/clinic.jpg"
+              alt="Сучасний інтер'єр клініки Smile Clinic у Києві"
+              width="620"
+              height="540"
+              loading="lazy"
+            />
+            <div class="about__image-badge">
+              <svg
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <rect width="40" height="40" rx="10" fill="#2B7FE8" />
+                <path
+                  d="M20 8C15.5 8 12 11 12 15.5c0 2.5.8 4.5 2 6.5 1.5 2.5 2.5 5 2.5 7.5 0 .8.7 1.5 1.5 1.5s1.5-.7 1.5-1.5V26c0-.8.7-1.5 1.5-1.5s1.5.7 1.5 1.5v3.5c0 .8.7 1.5 1.5 1.5s1.5-.7 1.5-1.5c0-2.5 1-5 2.5-7.5 1.2-2 2-4 2-6.5C28 11 24.5 8 20 8z"
+                  fill="white"
+                />
+              </svg>
+              <span>Smile Clinic</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== DOCTORS ========== -->
+      <section class="doctors-section" id="doctors">
+        <div class="container">
+          <div class="section-header fade-in">
+            <h2 class="section-title">Наші лікарі</h2>
+            <div class="section-line"></div>
+            <p class="section-subtitle">
+              Команда сертифікованих спеціалістів з багаторічним досвідом
+            </p>
+          </div>
+          <div class="doctors-grid">
+            <article class="doctor-card fade-in">
+              <div class="doctor-card__photo">
+                <!-- Замініть на реальне фото лікаря -->
+                <img
+                  src="images/doctor2.jpeg"
+                  alt="Олександр Петрович Мороз — головний лікар"
+                  width="380"
+                  height="300"
+                  loading="lazy"
+                />
+              </div>
+              <div class="doctor-card__info">
+                <h3 class="doctor-card__name">Мороз Олександр Петрович</h3>
+                <p class="doctor-card__title">Головний лікар, імплантолог</p>
+                <p class="doctor-card__exp"><strong>18 років</strong> клінічного досвіду</p>
+                <p class="doctor-card__edu">
+                  Національний медичний університет ім. Богомольця, 2006 р.
+                </p>
+                <ul class="doctor-card__tags">
+                  <li>Імплантація</li>
+                  <li>Хірургія</li>
+                  <li>Протезування</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="doctor-card fade-in">
+              <div class="doctor-card__photo">
+                <!-- Замініть на реальне фото лікаря -->
+                <img
+                  src="images/doctor1.jpeg"
+                  alt="Тетяна Василівна Ковальчук — ортодонт"
+                  width="380"
+                  height="300"
+                  loading="lazy"
+                />
+              </div>
+              <div class="doctor-card__info">
+                <h3 class="doctor-card__name">Ковальчук Тетяна Василівна</h3>
+                <p class="doctor-card__title">Ортодонт, дитячий стоматолог</p>
+                <p class="doctor-card__exp"><strong>12 років</strong> клінічного досвіду</p>
+                <p class="doctor-card__edu">Харківський НМУ, 2012 р. Стажування у Варшаві</p>
+                <ul class="doctor-card__tags">
+                  <li>Ортодонтія</li>
+                  <li>Елайнери</li>
+                  <li>Дитяча стоматологія</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="doctor-card fade-in">
+              <div class="doctor-card__photo">
+                <!-- Замініть на реальне фото лікаря -->
+                <img
+                  src="images/doctor3.jpeg"
+                  alt="Дмитро Ігорович Бондаренко — терапевт"
+                  width="380"
+                  height="300"
+                  loading="lazy"
+                />
+              </div>
+              <div class="doctor-card__info">
+                <h3 class="doctor-card__name">Бондаренко Дмитро Ігорович</h3>
+                <p class="doctor-card__title">Терапевт, естетична стоматологія</p>
+                <p class="doctor-card__exp"><strong>9 років</strong> клінічного досвіду</p>
+                <p class="doctor-card__edu">Київський медичний університет, 2015 р.</p>
+                <ul class="doctor-card__tags">
+                  <li>Терапія</li>
+                  <li>Відбілювання</li>
+                  <li>Вініри</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== PRICES ========== -->
+      <section class="prices-section" id="prices">
+        <div class="container">
+          <div class="section-header fade-in">
+            <h2 class="section-title">Ціни на послуги</h2>
+            <div class="section-line"></div>
+            <p class="section-subtitle">
+              Прозоре ціноутворення без прихованих доплат. Безкоштовна первинна консультація
+            </p>
+          </div>
+          <div class="prices-wrap fade-in">
+            <table class="prices-table">
+              <thead>
+                <tr>
+                  <th>Послуга</th>
+                  <th>Вартість</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="price-row">
+                  <td class="price-row__service">Первинна консультація</td>
+                  <td class="price-row__price">Безкоштовно</td>
+                </tr>
+                <tr class="price-row">
+                  <td class="price-row__service">Лікування карієсу (1 поверхня)</td>
+                  <td class="price-row__price">800 – 1 400 грн</td>
+                </tr>
+                <tr class="price-row">
+                  <td class="price-row__service">Лікування пульпіту (канали)</td>
+                  <td class="price-row__price">2 200 – 4 500 грн</td>
+                </tr>
+                <tr class="price-row">
+                  <td class="price-row__service">Видалення зуба (просте)</td>
+                  <td class="price-row__price">700 – 1 200 грн</td>
+                </tr>
+                <tr class="price-row">
+                  <td class="price-row__service">Імплант Straumann (під ключ)</td>
+                  <td class="price-row__price">18 000 – 26 000 грн</td>
+                </tr>
+                <tr class="price-row">
+                  <td class="price-row__service">Цирконієва коронка</td>
+                  <td class="price-row__price">6 500 – 9 000 грн</td>
+                </tr>
+                <tr class="price-row">
+                  <td class="price-row__service">Відбілювання Zoom 4</td>
+                  <td class="price-row__price">3 500 – 4 800 грн</td>
+                </tr>
+                <tr class="price-row">
+                  <td class="price-row__service">Професійна гігієна (повна)</td>
+                  <td class="price-row__price">1 200 – 1 800 грн</td>
+                </tr>
+              </tbody>
+            </table>
+            <p class="prices-note">
+              * Точна вартість визначається після огляду. Діє розстрочка 0% до 12 місяців.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== PROMO BANNER ========== -->
+      <section class="promo" id="appointment">
+        <div class="container promo__inner">
+          <div class="promo__tooth" aria-hidden="true">
+            <svg viewBox="0 0 120 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse cx="60" cy="130" rx="40" ry="8" fill="rgba(43,127,232,0.15)" />
+              <path
+                d="M60 10C40 10 28 22 28 38c0 10 3 18 8 26 6 10 10 20 10 30 0 2 1.8 4 4 4s4-1.8 4-4V82c0-2 1.8-4 4-4s4 1.8 4 4v22c0 2 1.8 4 4 4s4-1.8 4-4c0-10 4-20 10-30 5-8 8-16 8-26 0-16-12-28-28-28z"
+                fill="white"
+                stroke="rgba(43,127,232,0.4)"
+                stroke-width="2"
+              />
+              <path
+                d="M46 20c-8 4-14 12-14 22"
+                stroke="rgba(255,255,255,0.8)"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+            </svg>
+          </div>
+          <div class="promo__content fade-in">
+            <h2 class="promo__title">Професійна гігієна порожнини рота зі знижкою 20%</h2>
+            <p class="promo__subtitle">
+              Ультразвук + Air Flow + фторування. Акція діє до 30 червня — тільки для нових
+              пацієнтів!
+            </p>
+          </div>
+          <a href="#contacts" class="btn btn--white promo__btn">Записатися зі знижкою</a>
+        </div>
+      </section>
+
+      <!-- ========== REVIEWS + CONTACTS ========== -->
+      <section class="bottom-section">
+        <div class="container bottom-section__grid">
+          <!-- Reviews -->
+          <div class="reviews" id="reviews">
+            <h2 class="section-title reviews__title fade-in">Відгуки пацієнтів</h2>
+            <div class="reviews__slider" id="reviewsSlider" aria-live="polite">
+              <div class="review-card active">
+                <div class="review-card__stars" aria-label="Оцінка 5 з 5">★★★★★</div>
+                <div class="review-card__quote" aria-hidden="true">&ldquo;</div>
+                <p class="review-card__text">
+                  Нарешті знайшла клініку, де лікувати зуби — не страшно! Лікар Бондаренко Дмитро
+                  Ігорович настільки уважний і делікатний, що я навіть не відчула анестезії. Зробили
+                  одразу чотири зуби за два відвідування. Тепер усією родиною ходимо сюди!
+                </p>
+                <div class="review-card__author">
+                  <strong>Оксана Гриценко</strong>
+                  <span>пацієнт клініки з 2021 року</span>
+                </div>
+              </div>
+
+              <div class="review-card">
+                <div class="review-card__stars" aria-label="Оцінка 5 з 5">★★★★★</div>
+                <div class="review-card__quote" aria-hidden="true">&ldquo;</div>
+                <p class="review-card__text">
+                  Поставили імплант Straumann за два відвідування. Хірург Мороз — майстер своєї
+                  справи, жодного болю ні під час, ні після операції. Рекомендую всім, хто боїться
+                  імплантації — тут це зовсім не страшно. Гарантія на 10 років!
+                </p>
+                <div class="review-card__author">
+                  <strong>Василь Ткаченко</strong>
+                  <span>пацієнт клініки з 2022 року</span>
+                </div>
+              </div>
+
+              <div class="review-card">
+                <div class="review-card__stars" aria-label="Оцінка 5 з 5">★★★★★</div>
+                <div class="review-card__quote" aria-hidden="true">&ldquo;</div>
+                <p class="review-card__text">
+                  Привела дитину на брекети до Ковальчук Тетяни Василівни. За рік прикус виправлено
+                  практично повністю! Лікар завжди пояснює кожен крок, дитина зовсім не боїться
+                  відвідувань. Дуже вдячна за терпіння та професіоналізм.
+                </p>
+                <div class="review-card__author">
+                  <strong>Ірина Савченко</strong>
+                  <span>мама пацієнта</span>
+                </div>
+              </div>
+
+              <div class="review-card">
+                <div class="review-card__stars" aria-label="Оцінка 5 з 5">★★★★★</div>
+                <div class="review-card__quote" aria-hidden="true">&ldquo;</div>
+                <p class="review-card__text">
+                  Відбілювання Zoom 4 — результат просто вражає! Зуби стали на 7 тонів яскравіші за
+                  одну годину. Рекомендація лікаря щодо догляду після процедури дуже допомогла
+                  зберегти результат. Буду радити клініку всім знайомим!
+                </p>
+                <div class="review-card__author">
+                  <strong>Наталія Кравченко</strong>
+                  <span>пацієнт клініки з 2023 року</span>
+                </div>
+              </div>
+            </div>
+            <div class="reviews__dots" role="tablist" aria-label="Перемикач відгуків">
+              <button
+                class="reviews__dot active"
+                role="tab"
+                aria-selected="true"
+                aria-label="Відгук 1"
+                data-index="0"
+              ></button>
+              <button
+                class="reviews__dot"
+                role="tab"
+                aria-selected="false"
+                aria-label="Відгук 2"
+                data-index="1"
+              ></button>
+              <button
+                class="reviews__dot"
+                role="tab"
+                aria-selected="false"
+                aria-label="Відгук 3"
+                data-index="2"
+              ></button>
+              <button
+                class="reviews__dot"
+                role="tab"
+                aria-selected="false"
+                aria-label="Відгук 4"
+                data-index="3"
+              ></button>
+            </div>
+          </div>
+
+          <!-- Contacts -->
+          <div class="contacts" id="contacts">
+            <h2 class="section-title contacts__title fade-in">Контакти</h2>
+            <ul class="contacts__list fade-in">
+              <li class="contacts__item">
+                <div class="contacts__icon">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#2B7FE8"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"
+                    />
+                    <circle cx="12" cy="9" r="2.5" />
+                  </svg>
+                </div>
+                <span
+                  >м. Київ, вул. Хрещатик, 15<br /><small style="color: #6b7280"
+                    >ст. м. Хрещатик, 3 хв. пішки</small
+                  ></span
+                >
+              </li>
+              <li class="contacts__item">
+                <div class="contacts__icon">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#2B7FE8"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M12 6v6l4 2" />
+                  </svg>
+                </div>
+                <span>Пн–Пт: 9:00 – 21:00<br />Сб–Нд: 10:00 – 18:00</span>
+              </li>
+              <li class="contacts__item">
+                <div class="contacts__icon">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#2B7FE8"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"
+                    />
+                  </svg>
+                </div>
+                <a href="tel:+380441234567" class="contacts__link">+380 44 123-45-67</a>
+              </li>
+              <li class="contacts__item">
+                <div class="contacts__icon">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#2B7FE8"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                    />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                </div>
+                <a href="mailto:info@smile-clinic.ua" class="contacts__link"
+                  >info@smile-clinic.ua</a
+                >
+              </li>
+            </ul>
+
+            <div class="contacts__socials fade-in">
+              <a href="#" class="social-btn" aria-label="Instagram">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2B7FE8"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="#2B7FE8" stroke="none" />
+                </svg>
+              </a>
+              <a href="#" class="social-btn" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="#2B7FE8" aria-hidden="true">
+                  <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+                </svg>
+              </a>
+              <a href="#" class="social-btn" aria-label="Telegram">
+                <svg viewBox="0 0 24 24" fill="#2B7FE8" aria-hidden="true">
+                  <path
+                    d="M21.198 2.433a2.242 2.242 0 00-1.022.215l-17.5 7.5a2.25 2.25 0 00.126 4.17l3.949 1.303 1.868 5.603a.75.75 0 001.364.163l2.532-3.797 4.818 3.212a2.25 2.25 0 003.376-1.558l2.29-15.5a2.25 2.25 0 00-1.801-2.311z"
+                  />
+                </svg>
+              </a>
+              <a href="#" class="social-btn" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" fill="#2B7FE8" aria-hidden="true">
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                  />
+                </svg>
+              </a>
+            </div>
+
+            <div class="contacts__map fade-in">
+              <!-- Замініть на реальну вбудовану карту Google Maps -->
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2540.6529298160453!2d30.52203727655711!3d50.44756507159157!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ce53fcffc3af%3A0x290a159fcbb5f4e4!2z0YPQuy4g0JrRgNC10YnQsNGC0LjQuiwgMTUsINCa0LjQtdCyLCAwMjAwMA!5e0!3m2!1sru!2sua!4v1781939152256!5m2!1sru!2sua"
+                width="600"
+                height="450"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+              <a
+                href="https://maps.google.com/?q=Хрещатик+15+Київ"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contacts__map-link"
+                >Прокласти маршрут</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer" id="footer">
+      <div class="container footer__inner">
+        <p class="footer__copy">&copy; 2024 Smile Clinic. Всі права захищені.</p>
+        <nav class="footer__nav" aria-label="Нижня навігація">
+          <a href="#" class="footer__link">Політика конфіденційності</a>
+          <a href="#" class="footer__link">Згода на обробку даних</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
